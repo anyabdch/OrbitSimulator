@@ -1,4 +1,4 @@
-# CPS Orbit
+# Orbit Simulator
 
 ## Description
 An interactive simulation for understanding orbital motion and trajectories.
@@ -21,4 +21,5 @@ Run locally!
 
 ## Future Directions
 - Feedback option for correct and incorrect parameter inputs
+
 - Responsive CSS for mobile viewing
